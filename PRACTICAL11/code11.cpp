@@ -1,14 +1,22 @@
 #include<iostream>
 using namespace std;
 template <typename T>
-T myMax(T x,T y)
+void mySwap(T &a, T &b)
 {
-    return(x>y)?x:y;
+    T temp= a;
+    a=b;
+    b= temp;
 }
 int main()
 {
-    cout<<"Higher Marks:"<<myMax<int>(75,90)<<endl;
-    cout<<"Higher Price:"<<myMax<double>(499.50,699.75)<<endl;
-    cout<<"Higher Sensor Reading:"<<myMax<float>(25.5f,30.8f)<<endl;
+    int emp1=101, emp2= 102;
+    mySwap(emp1,emp2);
+    cout<<"Employee IDs after swap:"<<emp1<<" "<<emp2<<endl;
+    int room1=201, room2=205;
+    mySwap(room1,room2);
+    cout<<"Room numbers after swap:"<<room1<<" "<<room2<<endl;
+    float p1=1.5, p2=2.5;
+    mySwap(p1,p2);
+    cout<<"Task Priorities:"<<p1<<" "<<p2<<endl;
     return 0;
 }
